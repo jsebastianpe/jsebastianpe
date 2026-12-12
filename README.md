@@ -1,6 +1,6 @@
 # Hola, soy Juan Sebastián Pérez 👋
 
-**Junior Software Developer · Python · SQL · Backend & Datos**
+**Software Developer · Python · SQL · Backend & Datos**
 📍 Armenia, Quindío, Colombia · Abierto a trabajo remoto o híbrido
 
 Ingeniero en Ciencia de Datos (plan de estudios completado, UNITEC) que construye **aplicaciones web completas**:
@@ -58,13 +58,13 @@ Tienda en línea con catálogo, carrito y pagos con **Wompi** (tarjetas, PSE, Ne
 
 ## 🎯 Lo que busco
 
-Un rol de **Junior Backend / Software Developer** o **Data Engineer Junior**, en un equipo donde pueda aportar con
+Un rol de **Backend / Software Developer** o **Data Engineer**, en un equipo donde pueda aportar con
 Python y SQL y seguir creciendo en ingeniería de datos, pipelines y buenas prácticas de producción.
 
 <details>
 <summary><b>🇺🇸 English summary</b></summary>
 
-Junior Software Developer from Colombia with a Data Science Engineering background (coursework completed). I build
+Software Developer from Colombia with a Data Science Engineering background (coursework completed). I build
 full-stack web applications with **Python (FastAPI, Django), SQL/PostgreSQL and JavaScript**, always with automated
 tests (pytest, Playwright) and Docker-based deployment. Highlights: a retail management system integrating
 Colombia's official wholesale price data (DANE SIPSA), a multitenant booking platform with PostgreSQL Row-Level
