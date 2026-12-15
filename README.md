@@ -34,14 +34,21 @@ agenda, caja, inventario, comisiones y reportes. **Multitenant**: varias barber�
 
 `Python` `Django` `PostgreSQL / SQLite` `HTMX` `Alpine.js` `Tailwind CSS`
 
-### ☕ [Am Bú Coffee — E-commerce de café de especialidad](https://github.com/jsebastianpe/ambu-cafe)
-Tienda en línea con catálogo, carrito y pagos con **Wompi** (tarjetas, PSE, Nequi).
+### ☕ Am Bú Coffee — E-commerce de café de especialidad
+Tienda en línea completa para un negocio de café del Quindío, con **tienda, panel interno del equipo y backend** como tres piezas
+independientes sobre PostgreSQL. Más de **290 commits** en un flujo de ramas, pull requests, revisión y CI obligatorio.
 
-- Precios y totales calculados solo en el servidor; estado del pago confirmado por webhook firmado
-- Consultas SQL parametrizadas y secretos fuera del código
-- Pruebas con Jest y end-to-end con Playwright; flujo de Git con pull requests y revisión de código
+- **Pagos con Mercado Pago (Checkout Pro, API de Orders)**: tarjeta, PSE y cuotas. La tienda nunca ve datos de tarjeta; el estado del pago se consulta siempre al servidor de Mercado Pago, y el webhook firmado solo avisa qué orden revisar
+- **Dashboard del equipo en tiempo real** (app React aparte, con sesión y roles propios): pedidos, envíos, clientes, boletín y mensajes que se actualizan solos y avisan al equipo de novedades
+- **Backend en Node/Express con arquitectura por capas y dominio separado**: precios y totales calculados solo en el servidor, correo con *outbox* transaccional y candado de líder para tareas programadas
+- **Seguridad y cumplimiento**: CAPTCHA (Cloudflare Turnstile), consultas SQL parametrizadas, auditoría de acciones, Habeas Data (Ley 1581 de 2012)
+- **CI/CD**: GitHub Actions con pruebas, `npm audit`, Semgrep (SAST), Gitleaks (secretos), E2E en navegador real, prueba automática de respaldo y restauración, y Dependabot
+- **Calidad**: más de **2.100 pruebas** en el backend (cobertura de líneas ≈ 97 %), Vitest en frontend y panel, Playwright de extremo a extremo
+- **Decisiones documentadas** como ADR: migración de CRA a Vite, Mercado Pago como única pasarela, panel como app separada y esquema de BD con claves `bigint`
 
-`JavaScript` `React` `Node.js` `Express` `PostgreSQL` `Jest` `Playwright`
+`JavaScript` `React` `Vite` `Node.js` `Express 5` `PostgreSQL` `Mercado Pago` `Jest` `Vitest` `Playwright` `GitHub Actions` `Semgrep`
+
+> 🔒 Repositorio privado (proyecto de un cliente): con gusto hago una demostración del código y de la arquitectura en una entrevista.
 
 ---
 
@@ -50,10 +57,10 @@ Tienda en línea con catálogo, carrito y pagos con **Wompi** (tarjetas, PSE, Ne
 | Área | Tecnologías |
 |---|---|
 | **Lenguajes** | Python · SQL · JavaScript · HTML · CSS |
-| **Backend** | FastAPI · Django · Node.js / Express · APIs REST · autenticación y roles |
+| **Backend** | FastAPI · Django · Node.js / Express · APIs REST · autenticación y roles · pasarelas de pago (Mercado Pago) · outbox transaccional |
 | **Datos** | PostgreSQL · SQLAlchemy · Alembic · modelado relacional · integración de datos públicos (DANE SIPSA) · tareas programadas (APScheduler) |
-| **Frontend** | React · HTMX · Alpine.js · Tailwind CSS · JavaScript sin frameworks |
-| **Calidad y DevOps** | pytest · Jest · Playwright · Docker Compose · Git / GitHub |
+| **Frontend** | React · Vite · HTMX · Alpine.js · Tailwind CSS · JavaScript sin frameworks |
+| **Calidad y DevOps** | pytest · Jest · Vitest · Playwright · Docker Compose · GitHub Actions (CI) · Semgrep · Gitleaks · Dependabot · ADR · Git / GitHub |
 | **Productividad** | Desarrollo asistido por IA (Claude): defino requisitos y arquitectura, reviso y corrijo el código |
 
 ## 🎯 Lo que busco
@@ -68,7 +75,7 @@ Software Developer from Colombia with a Data Science Engineering background (cou
 full-stack web applications with **Python (FastAPI, Django), SQL/PostgreSQL and JavaScript**, always with automated
 tests (pytest, Playwright) and Docker-based deployment. Highlights: a retail management system integrating
 Colombia's official wholesale price data (DANE SIPSA), a multitenant booking platform with PostgreSQL Row-Level
-Security, and an e-commerce store with signed payment webhooks. Open to remote **Junior Backend** or
+Security, and a full e-commerce platform (storefront, real-time team dashboard, Mercado Pago payments with signed webhooks, 2,100+ backend tests and a CI pipeline with SAST and secret scanning). Open to remote **Junior Backend** or
 **Junior Data Engineer** roles. Spanish: native · English: intermediate.
 
 </details>
