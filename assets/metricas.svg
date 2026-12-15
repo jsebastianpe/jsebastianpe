@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Métricas: 3 aplicaciones, más de 2.100 pruebas, cobertura cercana al 97 por ciento, más de 290 commits">
+  <defs>
+    <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="c0"><rect x="0" y="10" width="282" height="130" rx="14"/></clipPath>
+    <clipPath id="c1"><rect x="306" y="10" width="282" height="130" rx="14"/></clipPath>
+    <clipPath id="c2"><rect x="612" y="10" width="282" height="130" rx="14"/></clipPath>
+    <clipPath id="c3"><rect x="918" y="10" width="282" height="130" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .t{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+    .card{fill:#0f172a;stroke:#1e293b;stroke-width:1.5}
+    .n{font-size:46px;font-weight:700;fill:#fff}
+    .l{font-size:14px;fill:#94a3b8}
+    .in{opacity:0;animation:in .9s cubic-bezier(.2,.7,.2,1) forwards}
+    @keyframes in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    .d1{animation-delay:.1s}.d2{animation-delay:.3s}.d3{animation-delay:.5s}.d4{animation-delay:.7s}
+    .tp{stroke-dasharray:282;stroke-dashoffset:282;animation:dr 1.2s ease-out forwards}
+    @keyframes dr{to{stroke-dashoffset:0}}
+    .sh{animation:sw 6s ease-in-out infinite}
+    @keyframes sw{0%{transform:translateX(-320px)}55%,100%{transform:translateX(320px)}}
+  </style>
+  <g class="in d1"><rect class="card" x="0" y="10" width="282" height="130" rx="14"/><g clip-path="url(#c0)"><rect class="sh" x="0" y="10" width="140" height="130" fill="url(#sh)"/></g>
+    <line class="tp" x1="0" y1="11" x2="282" y2="11" stroke="url(#ln)" stroke-width="3"/>
+    <text class="t n" x="141" y="75" text-anchor="middle">3</text><text class="t l" x="141" y="108" text-anchor="middle">aplicaciones completas</text></g>
+  <g class="in d2"><rect class="card" x="306" y="10" width="282" height="130" rx="14"/><g clip-path="url(#c1)"><rect class="sh" x="306" y="10" width="140" height="130" fill="url(#sh)" style="animation-delay:.4s"/></g>
+    <line class="tp" x1="306" y1="11" x2="588" y2="11" stroke="url(#ln)" stroke-width="3" style="animation-delay:.2s"/>
+    <text class="t n" x="447" y="75" text-anchor="middle">2.100+</text><text class="t l" x="447" y="108" text-anchor="middle">pruebas automatizadas (backend)</text></g>
+  <g class="in d3"><rect class="card" x="612" y="10" width="282" height="130" rx="14"/><g clip-path="url(#c2)"><rect class="sh" x="612" y="10" width="140" height="130" fill="url(#sh)" style="animation-delay:.8s"/></g>
+    <line class="tp" x1="612" y1="11" x2="894" y2="11" stroke="url(#ln)" stroke-width="3" style="animation-delay:.4s"/>
+    <text class="t n" x="753" y="75" text-anchor="middle">~97 %</text><text class="t l" x="753" y="108" text-anchor="middle">cobertura de líneas (backend)</text></g>
+  <g class="in d4"><rect class="card" x="918" y="10" width="282" height="130" rx="14"/><g clip-path="url(#c3)"><rect class="sh" x="918" y="10" width="140" height="130" fill="url(#sh)" style="animation-delay:1.2s"/></g>
+    <line class="tp" x1="918" y1="11" x2="1200" y2="11" stroke="url(#ln)" stroke-width="3" style="animation-delay:.6s"/>
+    <text class="t n" x="1059" y="75" text-anchor="middle">290+</text><text class="t l" x="1059" y="108" text-anchor="middle">commits con PR y CI obligatorio</text></g>
+</svg>

@@ -14,14 +14,7 @@ modelado en PostgreSQL, APIs REST, interfaz y pruebas automatizadas, para negoci
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center"><h3>3</h3><sub>aplicaciones completas<br/>con pruebas y despliegue</sub></td>
-    <td align="center"><h3>2.100+</h3><sub>pruebas automatizadas<br/>en el backend de Am Bú</sub></td>
-    <td align="center"><h3>~97 %</h3><sub>cobertura de líneas<br/>en ese backend</sub></td>
-    <td align="center"><h3>290+</h3><sub>commits con ramas, PR<br/>y CI obligatorio</sub></td>
-  </tr>
-</table>
+<img src="assets/metricas.svg" alt="Métricas: 3 aplicaciones, más de 2.100 pruebas, cobertura cercana al 97 %, más de 290 commits" width="100%"/>
 
 </div>
 
@@ -33,6 +26,8 @@ modelado en PostgreSQL, APIs REST, interfaz y pruebas automatizadas, para negoci
 <sub>`JavaScript` · `React` · `Vite` · `Node.js` · `Express 5` · `PostgreSQL` · `Mercado Pago` · `Jest` · `Vitest` · `Playwright` · `GitHub Actions` · `Semgrep`</sub>
 
 Tienda en línea de un negocio de café del Quindío, formada por tres piezas independientes sobre PostgreSQL: **tienda, panel del equipo y backend**.
+
+<img src="assets/arquitectura.svg" alt="Arquitectura de Am Bú Coffee: tienda y panel consumen una API Node.js que usa PostgreSQL, Mercado Pago y correo SMTP" width="100%"/>
 
 | | |
 |---|---|
