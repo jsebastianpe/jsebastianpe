@@ -1,16 +1,18 @@
-# Hola, soy Juan Sebastián Pérez 👋
+<div align="center">
 
-**Software Developer · Python · SQL · Backend & Datos**
-📍 Armenia, Quindío, Colombia · Abierto a trabajo remoto o híbrido
+<img src="assets/header.svg" alt="Juan Sebastián Pérez — Software Developer" width="100%"/>
 
-Ingeniero en Ciencia de Datos (plan de estudios completado, UNITEC) que construye **aplicaciones web completas**:
-modelado de datos en PostgreSQL, APIs REST en Python, interfaz y pruebas automatizadas. Mis proyectos resuelven
-problemas reales de negocios colombianos: inventario y precios, reservas y comercio electrónico.
+**Ingeniero en Ciencia de Datos (plan de estudios completado, UNITEC) que construye aplicaciones web completas:**
+modelado en PostgreSQL, APIs REST, interfaz y pruebas automatizadas, para negocios reales de Colombia.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-sebasti%C3%A1n-p%C3%A9rez-jaramillo-032a0b2a4)
 [![Email](https://img.shields.io/badge/jspj0403@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jspj0403@gmail.com)
 
----
+<img src="assets/stack.svg" alt="Tecnologías" width="100%"/>
+
+</div>
+
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## 🚀 Proyectos destacados
 
@@ -50,7 +52,7 @@ independientes sobre PostgreSQL. Más de **290 commits** en un flujo de ramas, p
 
 > 🔒 Repositorio privado (proyecto de un cliente): con gusto hago una demostración del código y de la arquitectura en una entrevista.
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## 🛠️ Stack
 
