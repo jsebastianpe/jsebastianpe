@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Arquitectura de Am Bú Coffee: tienda y panel hablan con una API Node.js que usa PostgreSQL, Mercado Pago y correo SMTP">
+<style>
+.t{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+.bx{fill:#0f172a;stroke:#22d3ee;stroke-opacity:.5;stroke-width:1.5}
+.tt{font-size:18px;font-weight:600;fill:#fff}.ss{font-size:13px;fill:#94a3b8}
+.fl{fill:none;stroke:#22d3ee;stroke-width:2;stroke-linecap:round;stroke-dasharray:6 12;opacity:.9;animation:fw 1.6s linear infinite}
+@keyframes fw{to{stroke-dashoffset:-36}}
+.nd{opacity:0;animation:in .8s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.api .bx{stroke:#f59e0b;stroke-opacity:.9;stroke-width:2}
+.hl{animation:pl 3s ease-in-out infinite}@keyframes pl{0%,100%{stroke-opacity:.9}50%{stroke-opacity:.2}}
+.cap{font-size:13px;fill:#64748b;letter-spacing:2px}
+</style>
+<rect width="1200" height="360" rx="16" fill="#0b1220"/>
+<text class="t cap" x="40" y="30">ARQUITECTURA · AM BÚ COFFEE</text>
+<path d="M290,96.0 C380.0,96.0 380.0,181.0 470,181.0" class="fl" style="animation-delay:0s"/><path d="M290,266.0 C380.0,266.0 380.0,181.0 470,181.0" class="fl" style="animation-delay:0.4s"/><path d="M720,181.0 C810.0,181.0 810.0,76.0 900,76.0" class="fl" style="animation-delay:0.8s"/><path d="M720,181.0 C810.0,181.0 810.0,181.0 900,181.0" class="fl" style="animation-delay:1.2s"/><path d="M720,181.0 C810.0,181.0 810.0,286.0 900,286.0" class="fl" style="animation-delay:1.6s"/>
+<g class="nd" style="animation-delay:0.15s"><rect x="40" y="60" width="250" height="72" rx="12" class="bx"/><text class="t tt" x="165.0" y="92" text-anchor="middle">Tienda</text><text class="t ss" x="165.0" y="114" text-anchor="middle">React + Vite</text></g><g class="nd" style="animation-delay:0.3s"><rect x="40" y="230" width="250" height="72" rx="12" class="bx"/><text class="t tt" x="165.0" y="262" text-anchor="middle">Panel del equipo</text><text class="t ss" x="165.0" y="284" text-anchor="middle">React + Vite</text></g><g class="api"><g class="nd" style="animation-delay:0.44999999999999996s"><rect x="470" y="145" width="250" height="72" rx="12" class="bx"/><text class="t tt" x="595.0" y="177" text-anchor="middle">API</text><text class="t ss" x="595.0" y="199" text-anchor="middle">Node.js · Express</text></g></g><g class="nd" style="animation-delay:0.6s"><rect x="900" y="40" width="250" height="72" rx="12" class="bx"/><text class="t tt" x="1025.0" y="72" text-anchor="middle">PostgreSQL</text><text class="t ss" x="1025.0" y="94" text-anchor="middle">datos y outbox</text></g><g class="nd" style="animation-delay:0.75s"><rect x="900" y="145" width="250" height="72" rx="12" class="bx"/><text class="t tt" x="1025.0" y="177" text-anchor="middle">Mercado Pago</text><text class="t ss" x="1025.0" y="199" text-anchor="middle">Checkout Pro</text></g><g class="nd" style="animation-delay:0.8999999999999999s"><rect x="900" y="250" width="250" height="72" rx="12" class="bx"/><text class="t tt" x="1025.0" y="282" text-anchor="middle">Correo SMTP</text><text class="t ss" x="1025.0" y="304" text-anchor="middle">vía outbox</text></g>
+</svg>
